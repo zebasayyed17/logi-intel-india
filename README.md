@@ -60,15 +60,15 @@ Explores cargo distribution across seven reporting states for FY 2024–25.
 - Cargo distribution across six commodity categories.
 - State concentration and commodity insights.
 
-### 03 | 📈 India-wide Historical Trends
+### 03 | 🌊 Coastal Port Movement Analysis
 
-Examines historical cargo trends across the seven-state reporting series.
+Analyses historical coastal and overseas cargo movement across Goa & Daman-Diu from FY 1969–70 to FY 2020–21.
 
 **Key visualisations**
-- Seven-state combined cargo trend.
-- Historical reporting coverage by decade.
-- State-wise year-on-year cargo growth.
-- Historical performance and reporting insights.
+- Historical port traffic trends.
+- Loaded versus unloaded cargo movement.
+- Coastal versus overseas traffic composition.
+- Historical reporting coverage and key insights.
 
 ---
 
