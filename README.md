@@ -160,6 +160,16 @@ SQL analysis includes:
 
 ---
 
+## 📂 Project Files & Resources
+
+| File | Description |
+|---|---|
+| 📊 [Power BI Dashboard](./LOGI_INTEL_INDIA.pbix) | Complete interactive Power BI report |
+| 🐬 [SQL Analysis](./LOGI_INTEL_Analysis.sql) | MySQL queries and analytical views |
+| 📋 [Initial Data Audit](./LOGI_INTEL_India_Initial_Data_Audit.xlsx) | Initial dataset inspection and audit |
+| ✅ [Validation Register](./LOGI_INTEL_Validation_Register.xlsx) | Data quality and validation checks |
+
+
 ## 🎓 Project Outcomes
 
 LOGI-INTEL INDIA demonstrates practical experience in:
